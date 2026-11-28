@@ -1,0 +1,18 @@
+.mission-footer-actions{display:flex;align-items:center;gap:10px;flex:none}
+.mission-placement .mission-category{color:#eed2a9}.mission-placement .assessment-symbol{color:#d9b989}
+.mission-placement #placementSkip{color:#e0d5c5;border-color:#726756;font-size:12px;min-height:40px}
+.mission-free .mission-header .energy{margin-left:auto}.mission-free .pc-learning-layout{grid-template-columns:1fr;grid-template-rows:1fr}
+.mission-free .mission-guide p{display:block!important}.free-mode-badge{font-size:11px;color:#d1bb9a;border:1px solid #655c4e;padding:7px 10px;border-radius:20px;white-space:nowrap}
+.free-footer-status{display:flex;flex-direction:column;gap:4px;min-width:0}.free-footer-status small{font-size:11px;line-height:1.4;color:#b5c6ba}.free-footer-status small.save-error{color:#f0bd93}
+.competency-summary{display:grid;grid-template-columns:1fr 1fr;gap:12px;text-align:left;margin:19px 0 17px}
+.competency-summary section{border:1px solid #4b5950;border-radius:12px;background:#b0cca209;padding:15px}
+.competency-summary section.competency-review{border-color:#665a47;background:#c8a26609}
+.competency-summary h3{display:flex;align-items:center;gap:7px;font-size:13px;line-height:1.4;margin:0 0 10px;color:#c3dfc8}
+.competency-summary h3 .icon{width:17px;height:17px}.competency-summary .competency-review h3{color:#e5c595}
+.competency-summary ul{padding:0 0 0 15px;margin:0;display:grid;gap:7px;color:#e0e2e3;font-size:12px;line-height:1.5}
+.competency-summary .summary-empty,.competency-summary .summary-more{font-size:12px;line-height:1.5;color:#b7bfc1;margin:0}
+.competency-summary .summary-more{margin-top:8px}.competency-summary.is-compact{gap:9px;margin:14px 0}.competency-summary.is-compact section{padding:12px}.competency-summary.is-compact ul{font-size:11px}
+.success-report-link{display:block;width:100%;border:0;background:transparent;color:#ebbf88;font:inherit;font-size:12px;text-decoration:underline;text-underline-offset:4px;cursor:pointer;padding:7px;margin:0 0 8px}
+.report-state{display:inline-block;font-size:13px!important;padding:8px 12px;border:1px solid #7c6242;border-radius:30px;color:#efc494!important;background:#7a53241a}.report-state.is-validated{color:#b9dec5!important;border-color:#56745e;background:#4d77531a}
+.activity-success-card:has(.competency-summary){width:min(600px,100%)}
+@media(max-width:750px){.mission-footer-actions{gap:5px}.mission-placement .mission-footer{align-items:center}.mission-placement .mission-footer #feedback{font-size:10px}.mission-placement .mission-footer-actions{flex-direction:column;gap:3px}.mission-placement #placementSkip{min-height:26px;font-size:9px;padding:3px 6px}.mission-placement #nextTask{min-height:28px;font-size:10px;padding:5px 8px}.competency-summary{grid-template-columns:1fr}.competency-summary.is-compact{grid-template-columns:1fr 1fr;gap:7px}.competency-summary.is-compact section{padding:10px}.competency-summary.is-compact h3{font-size:11px}.competency-summary.is-compact ul,.competency-summary.is-compact p{font-size:10px}.free-mode-badge{justify-self:start}.mission-free #freeReset{font-size:10px;padding:7px}.mission-free #feedback{font-size:10px}}

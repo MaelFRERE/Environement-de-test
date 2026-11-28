@@ -1,0 +1,8 @@
+const $=id=>document.getElementById(id);
+const dateKey=(d=new Date())=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const defaults=()=>({avatar:null,name:'',premium:false,energy:5,energyDate:dateKey(),xp:0,dates:{},progress:{},review:{},motion:true,big:false,guideEnabled:true,coachVoiceEnabled:true,voiceGuideVersion:8,coachWelcomeSeen:false,addressMode:null,placementStatus:'unseen',placementResults:[],placementValidated:[],assessments:{},practiceHistory:{},masteryBadges:{}});
+let s=defaults();try{const old=JSON.parse(localStorage.getItem('lritAcademieV4'));if(old&&typeof old==='object'){s={...s,...old};if(!['tu','vous'].includes(s.addressMode))s.addressMode=null;if(!['unseen','skipped','done'].includes(s.placementStatus))s.placementStatus='unseen';if(!Array.isArray(s.placementResults))s.placementResults=[];if(!Array.isArray(s.placementValidated))s.placementValidated=[];for(const key of ['assessments','practiceHistory','masteryBadges'])if(!s[key]||typeof s[key]!=='object'||Array.isArray(s[key]))s[key]={};s.guideEnabled=true;if(old.voiceGuideVersion!==8){s.coachVoiceEnabled=true;s.voiceGuideVersion=8;save();}}}catch{}
+function save(){try{localStorage.setItem('lritAcademieV4',JSON.stringify(s))}catch{}}
+function esc(t){return String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function completed(id){return s.progress[id]||0}
+function streak(){let d=new Date(),n=0;if(!s.dates[dateKey(d)])d.setDate(d.getDate()-1);while(s.dates[dateKey(d)]){n++;d.setDate(d.getDate()-1)}return n}

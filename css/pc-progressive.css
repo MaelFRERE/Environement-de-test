@@ -1,0 +1,25 @@
+/* The same Windows-like menu layout is retained. Additional commands become
+   visible by theme; controls needed by that theme remain available. */
+.pc-desktop[data-command-level="essential"] .pc-notes-toolbar [data-format],
+.pc-desktop[data-command-level="essential"] .pc-notes-toolbar .pc-tool-separator,
+.pc-desktop[data-command-level="essential"] .pc-notes-toolbar .pc-font-name,
+.pc-desktop[data-command-level="everyday"] .pc-notes-toolbar [data-format],
+.pc-desktop[data-command-level="everyday"] .pc-notes-toolbar .pc-tool-separator,
+.pc-desktop[data-command-level="everyday"] .pc-notes-toolbar .pc-font-name,
+.pc-desktop[data-command-level="essential"] .pc-file-toolbar [data-act="new"],
+.pc-desktop[data-command-level="essential"] .pc-file-toolbar [data-act="cut"],
+.pc-desktop[data-command-level="essential"] .pc-file-toolbar [data-act="copy"],
+.pc-desktop[data-command-level="essential"] .pc-file-toolbar [data-act="paste"],
+.pc-desktop[data-command-level="essential"] .pc-file-toolbar [data-act="move"],
+.pc-desktop[data-command-level="essential"] .pc-file-toolbar [data-act="delete"],
+.pc-desktop[data-command-level="essential"] .pc-file-toolbar [data-viewmode],
+.pc-desktop[data-command-level="essential"] .pc-file-search,
+.pc-desktop[data-command-level="essential"] .pcb-newtab,
+.pc-desktop[data-command-level="essential"] [data-browser="bookmark"],
+.pc-desktop[data-command-level="essential"] [data-browser="downloads"],
+.pc-desktop[data-command-level="essential"] [data-bmenu="bookmarks"],
+.pc-desktop[data-command-level="essential"] [data-bmenu="find"] {display:none!important;}
+.pc-link-destination{margin:8px 0 14px;padding:10px 12px;border:1px solid #bdc6d2;border-radius:6px;background:#edf1f6;color:#26364b;font:13px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere;}
+.pc-link-destination[hidden]{display:none;}
+.pc-mail-fake-link:focus-visible{outline:3px solid #496d9c;outline-offset:4px;}
+.pc-mail-message button.pc-attachment-chip{cursor:pointer;font:inherit;max-width:100%;color:inherit;text-align:left;}

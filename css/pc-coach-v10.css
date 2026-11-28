@@ -1,0 +1,89 @@
+/* V10 — the companion has its own right-hand column at every viewport width.
+   Nothing in this stylesheet floats a character over the working desktop. */
+.mission-with-coach.coach-visible .pc-learning-layout,
+.mission-free.mission-with-coach.coach-visible .pc-learning-layout{display:grid;grid-template-columns:minmax(0,1fr) 352px;grid-template-rows:minmax(0,1fr);height:100%;min-height:0;min-width:0}
+.mission-with-coach.coach-visible.coach-is-compact .pc-learning-layout{grid-template-columns:minmax(0,1fr) 228px}
+.mission-with-coach .pc-coach-panel,.pc-presence-panel{display:flex;flex-direction:column;align-items:stretch;align-self:stretch;gap:18px;height:100%;min-height:0;max-height:none;min-width:0;overflow:auto;padding:17px 16px 14px;border:0;border-left:1px solid #4b4a46;background:linear-gradient(155deg,#2d2d2b,#222629 64%);box-shadow:-8px 0 30px #11161c18;scrollbar-width:thin;scrollbar-color:#6a6256 transparent;position:relative;z-index:4;box-sizing:border-box}
+.mission-with-coach .pc-coach-panel[hidden],.pc-presence-panel[hidden]{display:none!important}
+.pc-presence-panel .coach-panel-heading{display:flex;flex-wrap:wrap;align-items:center;gap:7px;padding-bottom:12px;flex:none}
+.presence-mode{font-size:8px;letter-spacing:.5px;color:#a8a79f}
+.pc-presence-panel .coach-conversation{display:grid;grid-template-columns:78px minmax(0,1fr);align-items:start;gap:8px;flex:none;min-width:0}
+.pc-presence-panel .coach-character{display:grid;place-items:center;grid-column:1;grid-row:1;width:84px;height:107px;margin:5px 0 0 -5px;align-self:start;overflow:visible}
+.pc-presence-panel .coach-dialogue{display:block;grid-column:2;grid-row:1;min-width:0;align-self:start}
+.pc-presence-panel .coach-bubble{border-radius:14px;padding:14px 13px 16px;background:#f4eee3;color:#2c2b28;min-width:0;box-shadow:0 4px 16px #0002;border:1px solid #d1c6b4}
+.pc-presence-panel .coach-bubble:before{top:38px;left:-7px;width:12px;height:12px}
+.pc-presence-panel .coach-bubble-meta{display:block;margin:0 0 10px}
+.pc-presence-panel .coach-text{font-size:18px;line-height:1.5;letter-spacing:-.2px;font-weight:550;max-height:none;overflow:visible;overflow-wrap:anywhere;color:#292a26}
+.presence-actions{display:flex;flex-direction:column;gap:10px;margin-top:auto;flex:none;min-width:0}
+.presence-actions>button{display:flex;align-items:center;justify-content:center;gap:8px;padding:11px 12px;min-height:42px;border:1px solid #54595d;border-radius:9px;background:#33383c;color:#eceae4;font:inherit;font-size:12px;line-height:1.4;cursor:pointer}
+.presence-actions>button.presence-primary{border-color:#bb8b53;background:#d6a56c;color:#2b241a;font-weight:700}
+.presence-actions>button:focus-visible,.coach-demonstration button:focus-visible,.coach-demo-offer button:focus-visible,.coach-voice-choice summary:focus-visible{outline:3px solid #f4d49f;outline-offset:3px}
+.presence-actions .pc-icon{width:17px;height:17px;flex:none}.presence-voice-status{font-size:11px;line-height:1.5;color:#c8b8a2}.presence-voice-status:empty{display:none}
+.coach-voice-choice{font-size:11px;line-height:1.5;border-top:1px solid #4b4b47;padding-top:10px;color:#c5c4bb}
+.coach-voice-choice summary{cursor:pointer;color:#c5c4bb;font-size:11px;list-style-position:inside}
+.coach-voice-choice label{display:flex;flex-direction:column;gap:5px;margin-top:10px;font-size:10px}
+.coach-voice-choice select{display:block;width:100%;max-width:100%;min-width:0;border:1px solid #68655c;border-radius:6px;background:#24292d;color:#eee8dc;padding:8px 5px;font:inherit}
+.coach-voice-choice-note{font-size:10px;line-height:1.5;color:#b6afa3;margin:7px 0 0;overflow-wrap:anywhere}
+.coach-definition-picture{margin:9px 0}.coach-definition-illustration{display:block;width:100%;height:auto;max-height:152px}
+.coach-idle-prompt{display:flex;align-items:center;gap:6px;padding:10px;flex-wrap:wrap}.coach-idle-prompt button{margin:0;min-height:36px}.coach-idle-prompt p:empty{display:none}
+.coach-demo-offer{display:flex;align-items:flex-start;flex-direction:column;gap:8px;background:#3b352c;border:1px solid #7b684c;border-radius:9px;padding:12px;color:#ead9bf;font-size:11px;line-height:1.5;flex:none}
+.coach-demo-offer button,.coach-demonstration>button{font:inherit;line-height:1.4;font-size:11px;font-weight:650;padding:8px 9px;border:1px solid #a98452;border-radius:7px;background:#d9b17b;color:#30251b;cursor:pointer}
+.coach-demonstration{border:1px solid #74634a;background:#30302c;border-radius:11px;padding:12px;min-width:0;flex:none}
+.coach-demonstration header{display:flex;align-items:center;justify-content:space-between;gap:8px;color:#ead9bc;font-size:12px}
+.coach-demonstration header button{display:grid;place-items:center;width:27px;height:27px;border:0;background:none;color:#e1c8a8;border-radius:5px}
+.coach-demonstration .pc-icon{width:17px;height:17px}
+.coach-demo-scope{font-size:9px;line-height:1.5;color:#bfb4a1;margin:5px 0 10px}
+.coach-demo-caption{font-size:11px;line-height:1.5;color:#eee5d5;margin:10px 0 6px}.coach-demo-instruction{font-size:10px;line-height:1.5;color:#c8b99f;margin:6px 0 12px}
+.coach-demo-preview{pointer-events:none;user-select:none;border:1px solid #a4aab0;border-radius:7px;background:#dbe3ea;overflow:hidden;position:relative;isolation:isolate}
+.coach-demo-toolbar{height:20px;display:flex;gap:3px;align-items:center;background:#f4f6f8;padding:0 7px;color:#54616f;font-size:8px}.coach-demo-toolbar i{display:block;width:4px;height:4px;border-radius:50%;background:#aeb9c2}.coach-demo-toolbar span{margin-left:5px}
+.coach-demo-canvas{position:relative;height:116px;padding:18px 15px;overflow:hidden;background:linear-gradient(125deg,#dce5ed,#b9c9d5)}
+.coach-demo-target{position:absolute;left:28%;top:30%;width:63%;min-height:32px;padding:7px 8px;background:#fafbfc;border:1px solid #819bb1;border-radius:5px;color:#203b50;font-size:10px;line-height:1.4;text-align:left;display:flex;align-items:center;justify-content:center;overflow:hidden;box-sizing:border-box}
+.coach-demo-target.demo-input{display:flex;flex-direction:column;align-items:flex-start;gap:4px}.coach-demo-target.demo-input>span{color:#5f7180;font-size:8px}
+.coach-demo-target em{font-style:normal;font-size:10px;display:block;overflow:hidden;white-space:nowrap;width:0;max-width:100%;color:#162f41}.coach-demo-target kbd{display:inline-flex;border:1px solid #8b9eaa;border-bottom-width:3px;border-radius:3px;background:#fff;padding:3px 8px;font:inherit}
+.coach-demo-source{position:absolute;left:10%;top:36%;width:26px;height:30px;display:grid;place-items:center;color:#56748c;background:#e8eef4;border:1px solid #8ca2b3;border-radius:4px;opacity:0}
+.coach-demo-cursor{position:absolute;left:9%;top:71%;width:19px;height:21px;color:#243947;filter:drop-shadow(0 1px 1px #fff);transform:translate(-2px,-2px)}
+.coach-demo-cursor svg{width:19px!important;height:21px!important;fill:currentColor}.coach-demo-ring{position:absolute;left:62%;top:49%;width:22px;height:22px;border:2px solid #b46b1f;border-radius:50%;opacity:0;transform:translate(-50%,-50%)}
+.coach-demo-preview.is-playing .coach-demo-cursor{animation:demo-cursor 4s ease both}.coach-demo-preview.is-playing[data-gesture=click] .coach-demo-ring{animation:demo-click 4s linear both}.coach-demo-preview.is-playing[data-gesture=double] .coach-demo-ring{animation:demo-double 4s linear both}.coach-demo-preview.is-playing[data-gesture=type] .coach-demo-ring{animation:demo-click 4s linear both}.coach-demo-preview.is-playing[data-gesture=type] .coach-demo-target em{animation:demo-type 4s steps(16,end) forwards}
+.coach-demo-preview[data-gesture=drag] .coach-demo-source{opacity:1}.coach-demo-preview.is-playing[data-gesture=drag] .coach-demo-source{animation:demo-drag 4s ease both}.coach-demo-preview.is-playing[data-gesture=key] kbd{animation:demo-key 4s linear both}
+@keyframes demo-cursor{0%,10%{left:9%;top:71%}35%,100%{left:62%;top:49%}}
+@keyframes demo-click{0%,37%,56%,100%{opacity:0;transform:translate(-50%,-50%) scale(.6)}41%,48%{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+@keyframes demo-double{0%,37%,45%,55%,100%{opacity:0;transform:translate(-50%,-50%) scale(.7)}40%,49%{opacity:1;transform:translate(-50%,-50%) scale(1.1)}}
+@keyframes demo-type{0%,48%{width:0}90%,100%{width:100%}}
+@keyframes demo-drag{0%,15%{left:10%;top:36%}65%,100%{left:53%;top:36%}}
+@keyframes demo-key{0%,47%,70%,100%{background:#fff;transform:translateY(0)}50%,66%{background:#e7be87;transform:translateY(2px)}}
+@media(min-width:1600px){.mission-with-coach.coach-visible .pc-learning-layout,.mission-free.mission-with-coach.coach-visible .pc-learning-layout{grid-template-columns:minmax(0,1fr) 380px}.mission-with-coach.coach-visible.coach-is-compact .pc-learning-layout{grid-template-columns:minmax(0,1fr) 246px}.pc-presence-panel{padding:22px 20px;gap:23px}.pc-presence-panel .coach-conversation{grid-template-columns:87px minmax(0,1fr)}.pc-presence-panel .coach-character{width:94px;height:125px}.pc-presence-panel .coach-text{font-size:20px}}
+@media(max-width:1100px){.mission-with-coach.coach-visible .pc-learning-layout,.mission-free.mission-with-coach.coach-visible .pc-learning-layout{grid-template-columns:minmax(0,1fr) 298px}.mission-with-coach.coach-visible.coach-is-compact .pc-learning-layout{grid-template-columns:minmax(0,1fr) 210px}.pc-presence-panel{padding:13px 12px;gap:15px}.pc-presence-panel .coach-conversation{grid-template-columns:60px minmax(0,1fr);gap:7px}.pc-presence-panel .coach-character{width:66px;height:92px}.pc-presence-panel .coach-text{font-size:16px}}
+@media(max-width:800px){
+ .mission-with-coach.coach-visible .pc-learning-layout,.mission-free.mission-with-coach.coach-visible .pc-learning-layout{grid-template-columns:minmax(0,1fr) clamp(168px,35vw,260px);grid-template-rows:minmax(0,1fr)}
+ .mission-with-coach.coach-visible.coach-is-compact .pc-learning-layout{grid-template-columns:minmax(0,1fr) clamp(156px,30vw,210px);grid-template-rows:minmax(0,1fr)}
+ .mission-with-coach .pc-coach-panel,.pc-presence-panel{display:flex;height:100%;min-height:0;max-height:none;border-left:1px solid #4b4a46;border-top:0;padding:12px 9px;gap:12px;overflow:auto}
+ .coach-panel-heading,.pc-presence-panel .coach-panel-heading{display:flex;font-size:9px;letter-spacing:.5px;padding-bottom:9px}.presence-mode{font-size:7px}
+ .coach-conversation,.coach-compact .coach-conversation,.pc-presence-panel .coach-conversation{grid-template-columns:42px minmax(0,1fr);gap:4px}
+ .mission-with-coach .coach-character,.mission-with-coach .coach-compact .coach-character,.pc-presence-panel .coach-character{display:grid;width:47px;height:65px;margin:6px 0 0 -4px;grid-column:1;grid-row:1}
+ .mission-with-coach .coach-dialogue,.pc-presence-panel .coach-dialogue{display:block;grid-column:2;grid-row:1}
+ .mission-with-coach .coach-bubble,.mission-with-coach .coach-compact .coach-bubble,.pc-presence-panel .coach-bubble{padding:10px 8px;border-radius:9px}
+ .mission-with-coach .coach-bubble:before,.pc-presence-panel .coach-bubble:before{width:9px;height:9px;left:-5px;top:27px}
+ .mission-with-coach .coach-text,.mission-with-coach .coach-compact .coach-text,.pc-presence-panel .coach-text{font-size:14px;line-height:1.5;letter-spacing:0;overflow-wrap:anywhere}
+ .coach-controls{display:flex;flex-direction:column;gap:9px;margin-top:auto}.coach-actions,.coach-compact .coach-actions{display:grid;grid-template-columns:1fr;gap:6px}
+ .coach-actions .coach-locate,.coach-compact .coach-actions .coach-locate{width:100%;min-height:36px;font-size:10px;padding:7px 5px}
+ .coach-controls button.coach-control,.coach-compact .coach-actions .coach-control{min-height:34px;font-size:10px;justify-content:center}
+ .coach-voice-status{font-size:9px}.coach-voice-status[data-state=idle]{display:flex!important}.coach-idle-prompt,.coach-definition,.coach-demonstration{padding:9px}
+ .presence-actions{gap:8px}.presence-actions>button{min-height:37px;padding:8px 6px;font-size:11px}.presence-voice-status{font-size:9px}
+ .coach-demo-canvas{height:105px;padding:10px}.coach-demo-target{font-size:9px;left:19%;width:76%}.coach-demo-caption{font-size:10px}
+ .coach-voice-choice,.coach-voice-choice summary{font-size:10px}.coach-voice-choice-note{font-size:9px}
+ .large-text .mission-with-coach .coach-text,.large-text .pc-presence-panel .coach-text{font-size:16px}
+}
+@media(max-width:480px){
+ .mission-with-coach.coach-visible .pc-learning-layout,.mission-free.mission-with-coach.coach-visible .pc-learning-layout{grid-template-columns:minmax(0,1fr) 166px}
+ .mission-with-coach.coach-visible.coach-is-compact .pc-learning-layout{grid-template-columns:minmax(0,1fr) 154px}
+ .mission-with-coach .pc-coach-panel,.pc-presence-panel{padding:9px 7px;gap:10px}.coach-conversation,.coach-compact .coach-conversation,.pc-presence-panel .coach-conversation{grid-template-columns:33px minmax(0,1fr);gap:3px}
+ .mission-with-coach .coach-character,.mission-with-coach .coach-compact .coach-character,.pc-presence-panel .coach-character{width:38px;height:55px;margin-left:-4px}
+ .mission-with-coach .coach-text,.mission-with-coach .coach-compact .coach-text,.pc-presence-panel .coach-text{font-size:13px;line-height:1.5}
+ .coach-size-toggle{width:25px;height:25px}.presence-mode{display:none}.coach-panel-heading{font-size:8px}
+ .coach-demo-toolbar span{font-size:7px}.coach-demo-scope{font-size:8px}.coach-demo-offer{padding:8px;font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){.coach-demo-preview *{animation:none!important}.coach-demo-cursor{left:62%;top:49%}.coach-demo-target em{width:100%}.coach-demo-ring{opacity:.7}}
+body.no-motion .coach-demo-preview *{animation:none!important}body.no-motion .coach-demo-cursor{left:62%;top:49%}body.no-motion .coach-demo-target em{width:100%}
+/* The requested demonstration replaces secondary controls, while the character remains visible. */
+.coach-showing-demo .coach-demo-offer,.coach-showing-demo .coach-controls,.coach-showing-demo .coach-error{display:none!important}
+.coach-showing-demo .coach-demonstration{margin-top:0}.coach-showing-demo .coach-bubble-meta{display:none!important}
